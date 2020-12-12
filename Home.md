@@ -49,6 +49,14 @@ Welcome to the HikariBook Wiki!
 
 • EC: it8995vg
 
+## Linux operating system support
+~~Currently, common bootloaders can be booted normally, but the whole machine freezes immediately after the Linux kernel is loaded, except for EFI STUB related content on the screen there is no output.~~ The problem of boot stuck has been solved. You can boot and start linux normally , and you can also run the graphical interface
+~~The serial port is required to obtain detailed logs to determine the cause of the problem.~~
+By modifying the startup parameters and compiling the kernel by yourself , Linux was successfully started , ~~but due to driver problems, no input (including
+otg external keyboard and mouse)~~
+By modifying the kernel source, a high pass snapdragon 845 of the USB driver can make close screens Type-C port work.
+At present, Linux support is out of the completely useless stage, and you can consider adapting the distribution.
+
 ## General Info
 
 • The debug serial port is located on the socket in the center top on the rear of the laptop. The pin marked 1 on the circuit board is the input, and the pin closest to this pin is the output. The default baud rate is 115200
