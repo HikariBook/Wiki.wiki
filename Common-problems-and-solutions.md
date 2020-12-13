@@ -12,16 +12,16 @@ The blue screen is caused by the mobile network, you can try the following solut
 
 The blue screen is caused by Bluetooth
 
-• Try to keep all Bluetooth devices with good signal quality and do not disconnect from the client side.
+• Try to keep all Bluetooth devices with good signal quality and do not disconnect from the client-side.
 
 • You can also consider turning off the Bluetooth switch of this device
 
 ### Termination code: SOC_CRITICAL_DEVICE_REMOVED
 This kind of BSOD’s cause is unknown. But it’s probably the storage driver and the depending drivers are corrupted.
 
-• Try restart the device.
+• Try to restart the device.
 
-• If that doesn’t work, try reinstall a clean copy of Windows 10.
+• If that doesn’t work, try to reinstall a clean copy of Windows 10.
 
 
 ### Termination code: SYSTEM_THREAD_EXCEPTION_NOT_HANDLED
@@ -60,10 +60,10 @@ Delay Time For Boot USB First", set this item to 1, and save.
 In addition, you can turn off the boot to usb drive.
 
 # Incomplete shutdown
-If you shut down the computer while it's plugged in it will not fully shut down because it is charging. But if you unplug it it will not finish shutting down and will start draining the power.
+If you shut down the computer while it's plugged in it will not fully shut down because it is charging. But if you unplug it will not finish shutting down and will start draining the power.
 
 # The touchscreen/keyboard/touchpad cannot be used in the BDS menu
-When booting to the BDS menu or other low-level modes, these devices will not respond because the relevant drivers are not loaded. You can use power button and volume keys, or use the type-c port to connect an external keyboard.
+When booting to the BDS menu or other low-level modes, these devices will not respond because the relevant drivers are not loaded. You can use power button and volume keys or use the type-c port to connect an external keyboard.
 
 Battery fully discharged (the remaining battery power is too low to power on)
 Typical issue: Forced reset still will not let it boot
