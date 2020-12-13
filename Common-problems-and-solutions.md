@@ -16,11 +16,34 @@ The blue screen is caused by Bluetooth
 
 • You can also consider turning off the Bluetooth switch of this device
 
+### Termination code: SOC_CRITICAL_DEVICE_REMOVED
+This kind of BSOD’s cause is unknown. But it’s probably the storage driver and the depending drivers are corrupted.
+
+• Try restart the device.
+
+• If that doesn’t work, try reinstall a clean copy of Windows 10.
+
+
 ### Termination code: SYSTEM_THREAD_EXCEPTION_NOT_HANDLED
 Driver error make sure you are using the suggested driver package
 
-# How to enable/disable mobile network?
+# How to force restart (if the device stuck)?
+Hold the power button for 10+ seconds.
 
+# How to enter the BDS menu?
+Hold the power button and the volume up button 10+ seconds while the laptop is off and not plugged in.
+
+# How to reset the BDS menu to factory settings?
+Enter the BDS menu, and then enter UEFI menu, using number 5,6,7 options to restore default settings.
+
+# How to boot from USB Stick?
+Enter the BDS menu, and select “Boot USB First”, and confirm.
+
+# Can you use the “Mass Storage device” mode?
+Yes, you can use the Mass Storage option in the BDS menu to mount the built-in storage as a Mass Storage Device. First, you should connect the device to another working computer (by using the USB-C port AWAY from the screen), and then get into the BDS menu, select the “MassStorage” option, in the menu select the device you want to mount (and you can use number keys to simply select), and confirm it at the last line.
+
+
+# How to enable/disable mobile network?
 • Enabling Mobile Network: Wipe the current modemst1 and modemst2 partitions (Back them up first)
 
 • Disable mobile network: restore modemst1 and modemst2 partitions to their original data
