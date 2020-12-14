@@ -9,10 +9,12 @@
 6. Select create download package
 7. extract the zip
 8. run the windows .bat file to download all the files needed and convert them into the iso files
+9. Wait until the process is finished and then extract everything out of it
+* You can optionally wait until the process in step 8 is almost done there is a temporary USB folder that is created wherever you extracted the zip it contains the files that go into the iso so you can make a copy of that before they are deleted to save time.
 
 ## To Inject drivers into WINPE (Setup)
 
-### Mounts the boot.wim at specficied folder
+### Mounts the boot.wim at specficied folder (boot.wim file is located %ISO_FILES%\sources\)
 `dism /mount-wim /wimfile:%PathToBootWimFile% /Index:1 /mountdir:%ImageMountDir%`
 
 ### Adds drivers to WINPE (Recurse adds drivers in sub-folders, force unsigned allows unsigned images)
@@ -23,7 +25,7 @@
 
 ## To inject drivers into Main System 
 
-### Lists editions in the install.wim
+### Lists editions in the install.wim (install.wim file is located %ISO_FILES%\sources\)
 `dism /Get-WimInfo /WimFile:%PathToInstallWimFile%`
 
 #### Mounts the edition located at Index 1 (Indexes are found in the above command)
