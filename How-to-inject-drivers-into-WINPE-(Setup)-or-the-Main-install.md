@@ -1,5 +1,3 @@
-# How to inject drivers into WINPE (Setup) or the main install
-
 ## Download Arm64 windows install files
 1. Go to https://uupdump.ml/ select either the latest insider preview or feature update (Cumulative updates are unsupported)
 2. Select Next
