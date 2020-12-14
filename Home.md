@@ -4,7 +4,7 @@ Welcome to the HikariBook Wiki!
 
 • 2 in 1 design with a full 360-degree hinge
 
-• Qualcomm 8cx processor, ARM64 processor architecture, 4 large core + 4 small core design, supports hardware virtualization but is disabled by firmware
+• Qualcomm 8cx processor, ARM64 architecture, 4 large core + 4 small core design, supports hardware virtualization but is disabled by firmware
 
 • LPDDR4 memory, supports the highest frequency 1866MHz, working frequency 1353MHz
 
