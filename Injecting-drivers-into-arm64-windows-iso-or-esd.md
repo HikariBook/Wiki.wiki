@@ -67,7 +67,7 @@ https://developer.microsoft.com/en-us/windows/hardware/windows-assessment-deploy
 
 3. Once finished look under Windows Kits in your start menu for Deployment and Imaging Tools run it as admin
 
-4. Run this command to pack your files into an iso (Replace %ISO_FILES% with wherever the files are you can customize the iso name at the end of the command)
+4. Run this command to pack your files into an iso (You can also customize the final iso name at the end of the command)
 `oscdimg.exe -m -o -u2 -udfver102 -bootdata:2#p0,e,b%ISO_FILES%\boot\etfsboot.com#pEF,e,b%ISO_FILES%\efi\microsoft\boot\efisys.bin %ISO_FILES% c:\HikariBook-Windows.iso`
 
 ## Export install.wim to .esd (optional) (Takes a long time )
