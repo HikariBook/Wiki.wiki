@@ -17,7 +17,7 @@
 ### Mounts the boot.wim at specficied folder (boot.wim file is located %ISO_FILES%\sources\)
 `dism /mount-wim /wimfile:%PathToBootWimFile% /Index:1 /mountdir:%ImageMountDir%`
 
-### Adds drivers to WINPE (Recurse adds drivers in sub-folders, force unsigned allows unsigned images)
+### Adds drivers to WINPE (Recurse adds drivers in sub-folders, force unsigned allows unsigned drivers to be added)
 `dism /Image:%ImageMountDir% /Add-Driver /Driver:%WINPEDriversDir% /Recurse /ForceUnsigned`
 
 ### Unmount and commit all changes to install.wim
