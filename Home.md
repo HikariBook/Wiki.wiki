@@ -37,17 +37,31 @@ Welcome to the HikariBook Wiki!
 
 • RAM: h9hcnnndbmal
 
-• Charging chip: smb2351*2
+• Charging chip: SMB2351*2
 
-• WIFI: wcb3998
+• WIFI: WCN3998
+
+• WiGiG: QCA6431
 
 • TPM: Nuvoton NPCT750A
 
-• NFC: q3304
+• NFC: NQ3304 (NXP NPC300)
 
-• Audio: wcd9341
+• Audio Codec: WCD9341
+
+• Audio Amp: WSA8815*2 (One for each speaker)
 
 • EC: it8995vg
+
+• Hall Sensor: YB8251ST23
+
+• Light Sensor: CM32181E
+
+• Compass: AK09917D*2
+
+• Gryro/Accel: ST LSM6DSOQ*2
+
+• Sar Sensor: SX9311*2
 
 ## Linux operating system support
 ~~Currently, common bootloaders can be booted normally, but the whole machine freezes immediately after the Linux kernel is loaded, except for EFI STUB related content on the screen there is no output.~~ The problem of boot stuck has been solved. You can boot and start linux normally , and you can also run the graphical interface
